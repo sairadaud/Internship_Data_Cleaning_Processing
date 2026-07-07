@@ -1,0 +1,12 @@
+Applicant_ID,Name,Age,Gender,City,Skills,Experience_Years,CGPA
+101,Ali,21.0,Male,Karachi,Python,1,3.5
+102,Sara,22.0,Female,Lahore,"Python, SQL",2,3.8
+103,Ahmed,,Male,Karachi,Excel,0,3.2
+104,Fatima,20.0,Female,Islamabad,,1,3.6
+105,John,45.0,Male,Lahore,Python,20,2.9
+106,Ayesha,19.0,Female,Karachi,SQL,1,
+107,Bilal,22.0,Male,Peshawar,Python,2,3.7
+108,Ali,21.0,Male,Karachi,Python,1,3.5
+109,Maria,23.0,Female,Lahore,Excel,1,3.3
+110,Usman,150.0,Male,Karachi,Python,25,3.0
+110,Usman,150.0,Male,Karachi,Python,25,3.0
